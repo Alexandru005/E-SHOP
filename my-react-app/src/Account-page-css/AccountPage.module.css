@@ -1,0 +1,81 @@
+.container-acc{
+    min-height: fit-content;
+    height: 100vh;
+    padding: 20px 100px;
+    display: grid;
+    grid-template-areas:
+    "us us y o"
+    "us us l l" ;
+    gap: 20px;
+    text-align: center;
+    color: white;
+    text-shadow: 3px 3px 6px black;
+}
+
+.profile{
+    grid-area: us;
+    background-color: rgba(196, 228, 246, 0.855);
+    box-shadow: 3px 3px 4px black;
+    min-height: fit-content;
+    min-width: fit-content;
+    padding: 10px 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile img{
+    width: 40%;
+    height: 40%;
+    border-radius: 50%;
+    box-shadow: 3px 3px 7px black;
+}
+
+.years{
+    grid-area: y;
+    background-color: rgba(109, 251, 182, 0.693);
+    box-shadow: 3px 3px 4px black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: fit-content;
+    min-width: fit-content;
+    padding: 10px 30px;
+    
+}
+
+.years h3{
+    font-size: 2rem;
+}
+
+.location{
+    grid-area: l;
+    background-color: rgba(109, 251, 182, 0.693);
+    box-shadow: 3px 3px 4px black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: fit-content;
+    min-width: fit-content;
+    padding: 10px 30px;
+}
+
+.orders{
+    grid-area: o;
+    background-color: rgba(109, 251, 182, 0.693);
+    box-shadow: 3px 3px 4px black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: fit-content;
+    min-width: fit-content;
+    padding: 10px 30px;
+}
+
+.orders h3{
+    font-size: 2rem;
+}

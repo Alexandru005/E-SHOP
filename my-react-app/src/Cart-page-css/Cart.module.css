@@ -1,0 +1,243 @@
+.container{
+    padding: 130px 100px;
+    height: 100vh;
+    min-height: fit-content;
+    display: grid;
+    grid-template-areas:
+    "p p p p  p tc"
+    "p p p p  p tc";
+    gap: 20px;
+}
+
+hr{
+    border-color: #333;
+    margin-bottom: 0;
+}
+
+.container-total-cupon{
+        grid-area: tc;
+}
+
+.products{
+    background-color: whitesmoke;
+    box-shadow: 3px 3px 7px black;
+    border-radius: 10px;
+    grid-area: p;
+    padding: 30px 20px;
+}
+
+.title{
+    font-size: 2.3rem;
+    font-weight: 500;
+    margin: 0;
+}
+
+.products-container{
+    list-style: none;
+    margin: 0;
+    padding: 5px 10px;
+}
+
+.product-element{
+    background-color: white;
+    margin: 10px 20px;
+    padding: 10px 20px;
+    border:solid 2px rgba(182, 182, 182, 0.351);
+    border-radius: 25px;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    align-items: center;
+}
+
+.prouct-left{
+    display: flex;
+    align-items: start;
+    padding: 10px;
+    width: 40%
+}
+
+.product-img{
+    width: 100px;
+    height: 100px;
+    margin-right: 20px
+}
+
+.product-name{
+    margin: 0;
+    font-weight: 500;
+}
+
+
+.prouct-right{
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    padding: 10px;
+    width: 40%
+}
+
+.product-price{
+    margin: 0;
+    margin-bottom: 10px;
+    font-size: 1.3rem;
+}
+
+.product-quantity{
+    margin: 0;
+    margin-bottom: 15px;
+}
+
+.product-quantity-value{
+    margin: 0 5px;
+    font-size: 1.2rem;
+}
+
+.decrease-button{
+    font-size: 0.8rem;
+    font-weight: 600;
+    border-radius: 50%;
+    background: linear-gradient(to right, rgb(255, 255, 255), darkgray);
+    color: #333;
+    text-shadow: 0px 0px 5px rgb(0, 0, 0);
+}
+
+.decrease-button:hover{
+    cursor: pointer;
+    background: linear-gradient(to right, rgb(255, 255, 255), rgb(80, 80, 80));
+}
+
+.add-button{
+    font-size: 0.8rem;
+    font-weight: 600;
+    border-radius: 50%;
+    background: linear-gradient(to right, rgb(255, 255, 255), darkgray);
+    color: #333;
+    text-shadow: 0px 0px 4px rgb(154, 154, 154);
+}
+
+.add-button:hover{
+    cursor: pointer;
+    background: linear-gradient(to right, rgb(255, 255, 255), rgb(80, 80, 80));
+}
+
+.remove-button{
+    font-weight: 600;
+    border: none;
+    border-radius: 5px;
+    padding: 3px 10px;
+    background: linear-gradient(to right, tomato, rgb(183, 1, 1));
+    color: whitesmoke;
+    text-shadow: 3px 3px 7px rgb(141, 2, 2);
+}
+
+.remove-button:hover{
+    cursor: pointer;
+    background: linear-gradient(to right, tomato, rgb(77, 0, 0));
+}
+
+.total{
+    background-color: whitesmoke;
+    box-shadow: 3px 3px 7px black;
+    border-radius: 10px;
+    padding: 30px 20px;
+    margin-bottom: 20px;
+}
+
+.title-total{
+    margin-top: 0;
+    margin-bottom: 25px;
+}
+
+.subtitle-total{
+    font-size: 0.95rem;
+    margin: 2px 0;
+}
+
+.subtitle-total small{
+    font-size: 0.6rem;
+}
+
+.discount{
+    color: rgb(211, 30, 30);
+    font-weight: 600;
+}
+
+.total-text{
+    font-size: 1.4rem;
+    margin-top: 10px;
+    margin-bottom: 0;
+}
+
+.total-price{
+    margin: 0;
+    font-size: 1.6rem;
+}
+
+.total-price small{
+    font-size: 1rem;
+}
+
+.continue{
+    background: linear-gradient(to right, lightgreen, rgb(0, 129, 0));
+    color: whitesmoke;
+    text-shadow: 3px 3px 3px darkgreen;
+    border-top-left-radius: 15px;
+    border-bottom-right-radius: 15px;
+    padding: 10px 0;
+    margin-top: 20px;
+    text-align: center;
+    width: 100%;
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.continue:hover{
+    background: linear-gradient(to right, lightgreen, rgb(1, 69, 1));
+    cursor: pointer;
+}
+
+.cupon{
+    background-color: whitesmoke;
+    box-shadow: 3px 3px 7px black;
+    border-radius: 10px;
+    padding: 30px 20px;
+}
+
+.cupon-title{
+    margin: 0;
+    margin-bottom: 20px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    
+}
+
+.input{
+    width: 100%;
+}
+
+.cupon-text{
+    background-color: white;
+    border: solid 2px rgba(176, 175, 175, 0.486);
+    padding: 5px 10px;
+    width: 70%;
+}
+
+.cupon-button{
+    border: solid 2px rgb(0, 129, 0);
+    border-bottom-left-radius: 0;
+    border-top-left-radius: 0;
+    border-bottom-right-radius: 10px;
+    border-top-right-radius: 10px;
+    background-color: rgb(0, 129, 0);
+    color: whitesmoke;
+    text-shadow: 3px 3px 3px darkgreen;
+    font-weight: 600;
+    padding: 5px 10px;
+}
+
+.cupon-button:hover{
+    border: solid 2px rgb(1, 69, 1);
+    background-color: rgb(1, 69, 1);
+    cursor: pointer;
+}
